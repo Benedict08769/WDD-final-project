@@ -309,7 +309,7 @@ button:hover, input[type="submit"]:hover { background: var(--red); }
     background-image: linear-gradient(
         rgba(0, 0, 0, 0.4),
         rgba(0, 0, 0, 0.4)
-    ), url("Muay_Thai_VS._Karate.webp");
+    ), url("images/Muay_Thai_VS._Karate.webp");
 
     background-size: 100% 100%;
     background-position: center;
